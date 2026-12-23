@@ -15,7 +15,7 @@ module.exports = merge(common, {
       patterns: [
         // Only ship images the pages use (img/ also holds large source photos)
         { from: 'img/ugreen', to: 'img/ugreen' },
-        { from: 'img/mimerolsa-logo-v3.webp', to: 'img/mimerolsa-logo-v3.webp' },
+        { from: 'img/mimerolsa-logo-dark.webp', to: 'img/mimerolsa-logo-dark.webp' },
         { from: 'css', to: 'css', noErrorOnMissing: true },
         { from: 'js/vendor', to: 'js/vendor', noErrorOnMissing: true },
         { from: 'icon.svg', to: 'icon.svg', noErrorOnMissing: true },
