@@ -151,6 +151,20 @@ nav {
   color: #2563eb;
 }
 
+/* Link to the store from the main site's menu */
+.nav-links .nav-store {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: #0b0b16;
+  color: #fff;
+}
+
+.nav-links .nav-store:hover,
+.nav-links .nav-store:focus-visible {
+  background: #a21caf;
+  color: #fff;
+}
+
 /* Mobile menu button (hidden on desktop) */
 .nav-toggle {
   display: none;
@@ -317,9 +331,75 @@ nav {
   line-height: 1.6;
 }
 
+/* Projects Section */
+.projects {
+  padding: 80px 0;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #1e293b;
+}
+
+.section-intro {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #64748b;
+  margin-bottom: 3rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.project-card h3 {
+  color: #1e293b;
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.project-card p {
+  color: #64748b;
+}
+
+.project-card .project-tag {
+  align-self: flex-start;
+  margin-bottom: 0.75rem;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.project-card .project-tech {
+  margin-top: auto;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #475569;
+}
+
 /* About Section */
 .about {
   padding: 80px 0;
+  background-color: #f8fafc;
 }
 
 .about h2 {
@@ -334,11 +414,42 @@ nav {
   font-size: 1.1rem;
   color: #64748b;
   max-width: 800px;
-  margin: 0 auto 3rem;
+  margin: 0 auto 1.25rem;
+}
+
+.stats {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 3rem auto;
+  text-align: center;
+}
+
+.stats li {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.stats strong {
+  font-size: 2.25rem;
+  line-height: 1.1;
+  color: #2563eb;
+}
+
+.stats span {
+  margin-top: 0.4rem;
+  color: #64748b;
+  font-size: 0.95rem;
 }
 
 .tech-stack {
-  max-width: 600px;
+  max-width: 900px;
   margin: 0 auto;
   text-align: center;
 }
@@ -352,12 +463,13 @@ nav {
 .tech-stack ul {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1rem;
 }
 
 .tech-stack li {
-  background-color: #f1f5f9;
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
   padding: 0.75rem 1rem;
   border-radius: 6px;
   font-weight: 500;
@@ -367,7 +479,6 @@ nav {
 /* Contact Section */
 .contact {
   padding: 80px 0;
-  background-color: #f8fafc;
 }
 
 .contact h2 {
@@ -388,13 +499,14 @@ nav {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 2rem;
-  max-width: 800px;
+  max-width: 1000px;
   margin: 0 auto;
 }
 
 .contact-item {
   text-align: center;
   background: white;
+  border: 1px solid #e2e8f0;
   padding: 2rem;
   border-radius: 12px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
@@ -464,6 +576,10 @@ footer {
     border-top: 1px solid #f1f5f9;
   }
 
+  .nav-links .nav-store {
+    border-radius: 0;
+  }
+
   .hero {
     padding: 130px 0 70px;
   }
@@ -477,12 +593,14 @@ footer {
   }
   
   .services h2,
+  .projects h2,
   .about h2,
   .contact h2 {
     font-size: 2rem;
   }
   
-  .services-grid {
+  .services-grid,
+  .projects-grid {
     grid-template-columns: 1fr;
   }
   

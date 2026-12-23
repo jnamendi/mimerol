@@ -30,3 +30,22 @@ if (toggle && links) {
     }
   });
 }
+
+// UGREEN store: category filters.
+const filters = document.querySelectorAll('.filter[data-filter]');
+const products = document.querySelectorAll('.product-card[data-category]');
+const filterStatus = document.getElementById('filter-status');
+
+filters.forEach((button) => {
+  button.addEventListener('click', () => {
+    const category = button.dataset.filter;
+    filters.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+    let shown = 0;
+    products.forEach((card) => {
+      const match = category === 'all' || card.dataset.category === category;
+      card.hidden = !match;
+      if (match) shown += 1;
+    });
+    if (filterStatus) filterStatus.textContent = `${shown} productos`;
+  });
+});

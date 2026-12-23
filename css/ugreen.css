@@ -1,0 +1,345 @@
+/* UGREEN store page (ugreen.html). Loaded after style.css. */
+
+.page-ugreen {
+  --store-dark: #0b0b16;
+  --store-accent: #c026d3;
+  --store-accent-2: #0ea5e9;
+}
+
+/* Dark header so the neon logo reads well */
+.page-ugreen .site-header {
+  background-color: var(--store-dark);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.page-ugreen .nav-links a {
+  color: #e2e8f0;
+}
+
+.page-ugreen .nav-links a:hover,
+.page-ugreen .nav-links a:focus-visible {
+  color: #f0abfc;
+}
+
+.page-ugreen .nav-toggle-bar,
+.page-ugreen .nav-toggle-bar::before,
+.page-ugreen .nav-toggle-bar::after {
+  background: #e2e8f0;
+}
+
+.page-ugreen .nav-toggle[aria-expanded="true"] .nav-toggle-bar {
+  background: transparent;
+}
+
+.page-ugreen :focus-visible {
+  outline-color: #f0abfc;
+}
+
+/* Hero */
+.store-hero {
+  background:
+    radial-gradient(circle at 20% 30%, rgba(192, 38, 211, 0.25), transparent 55%),
+    radial-gradient(circle at 85% 70%, rgba(14, 165, 233, 0.2), transparent 50%),
+    var(--store-dark);
+  color: #fff;
+  padding: 130px 0 70px;
+}
+
+.store-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.store-hero-logo {
+  width: 100%;
+  height: auto;
+}
+
+.store-hero h1 {
+  font-size: 2.6rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.store-hero p {
+  font-size: 1.15rem;
+  color: #cbd5e1;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+.store-hero .badge {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid rgba(240, 171, 252, 0.6);
+  border-radius: 999px;
+  color: #f0abfc;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.page-ugreen .cta-button {
+  background: linear-gradient(90deg, var(--store-accent), var(--store-accent-2));
+  color: #fff;
+}
+
+/* Benefits strip */
+.store-benefits {
+  background: #111127;
+  color: #fff;
+  padding: 2rem 0;
+}
+
+.store-benefits ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.store-benefits strong {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.store-benefits span {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+/* Products */
+.store-products {
+  padding: 80px 0;
+  background: #f8fafc;
+}
+
+.store-products h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #1e293b;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.filter {
+  padding: 0.5rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #fff;
+  color: #334155;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter span {
+  color: #94a3b8;
+}
+
+.filter:hover {
+  border-color: var(--store-accent);
+}
+
+.filter[aria-pressed="true"] {
+  background: var(--store-dark);
+  border-color: var(--store-dark);
+  color: #fff;
+}
+
+.filter[aria-pressed="true"] span {
+  color: #cbd5e1;
+}
+
+.product-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #fff;
+}
+
+.product-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1rem 1.25rem 1.25rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.product-cat {
+  color: #a21caf;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.product-card h3 {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #1e293b;
+  margin-bottom: 0.75rem;
+}
+
+.product-price {
+  margin-top: auto;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+}
+
+.product-cta {
+  display: block;
+  text-align: center;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  background: var(--store-dark);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.product-cta:hover,
+.product-cta:focus-visible {
+  background: #a21caf;
+}
+
+.page-ugreen .contact {
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .store-hero {
+    padding: 110px 0 50px;
+    text-align: center;
+  }
+
+  .store-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    justify-items: center;
+  }
+
+  .store-hero-logo {
+    max-width: 220px;
+  }
+
+  .store-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .store-hero p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .store-products h2 {
+    font-size: 2rem;
+  }
+
+  .page-ugreen .nav-links {
+    background: var(--store-dark);
+  }
+
+  .page-ugreen .nav-links a {
+    border-top-color: #1e1e38;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+
+  .product-body {
+    padding: 0.75rem;
+  }
+
+  .product-card h3 {
+    font-size: 0.9rem;
+  }
+
+  .product-price {
+    font-size: 1.2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card:hover {
+    transform: none;
+  }
+}
+
+/* WhatsApp order button */
+.product-cta-wa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #0e7a3f;
+  color: #fff;
+}
+
+.product-cta-wa:hover,
+.product-cta-wa:focus-visible {
+  background: #0b6232;
+}
+
+.product-cta-mail {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.product-cta-mail:hover,
+.product-cta-mail:focus-visible {
+  color: #a21caf;
+}
+
+.contact-orders {
+  border-color: #0e7a3f;
+  box-shadow: 0 0 0 2px rgba(14, 122, 63, 0.15);
+}
+
+.contact-orders h3 {
+  color: #0e7a3f;
+}

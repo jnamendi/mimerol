@@ -13,7 +13,9 @@ module.exports = merge(common, {
     }),
     new CopyPlugin({
       patterns: [
-        { from: 'img', to: 'img', noErrorOnMissing: true },
+        // Only ship images the pages use (img/ also holds large source photos)
+        { from: 'img/ugreen', to: 'img/ugreen' },
+        { from: 'img/mimerolsa-logo.webp', to: 'img/mimerolsa-logo.webp' },
         { from: 'css', to: 'css', noErrorOnMissing: true },
         { from: 'js/vendor', to: 'js/vendor', noErrorOnMissing: true },
         { from: 'icon.svg', to: 'icon.svg', noErrorOnMissing: true },
@@ -21,6 +23,7 @@ module.exports = merge(common, {
         { from: 'robots.txt', to: 'robots.txt', noErrorOnMissing: true },
         { from: 'icon.png', to: 'icon.png', noErrorOnMissing: true },
         { from: '404.html', to: '404.html', noErrorOnMissing: true },
+        { from: 'ugreen.html', to: 'ugreen.html' },
         { from: 'site.webmanifest', to: 'site.webmanifest', noErrorOnMissing: true },
       ],
     }),
