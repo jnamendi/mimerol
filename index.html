@@ -1,37 +1,40 @@
 <!doctype html>
-<html class="no-js" lang="">
+<html class="no-js" lang="en">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mimerol - Software Development Services</title>
-  <link rel="stylesheet" href="css/style.css">
   <meta name="description" content="Professional software development services including web applications, mobile apps, and custom software solutions.">
+  <link rel="stylesheet" href="css/style.css">
 
   <meta property="og:title" content="Mimerol - Software Development Services">
+  <meta property="og:description" content="Web applications, mobile apps, custom software and technical consulting.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="">
-  <meta property="og:image" content="">
-  <meta property="og:image:alt" content="Mimerol Software Development Services">
+  <meta property="og:image" content="/icon.png">
+  <meta property="og:image:alt" content="Mimerol logo">
+  <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="apple-touch-icon" href="/icon.png">
 
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#fafafa">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#ffffff">
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <nav>
-      <div class="logo">
-        <h1>
-          <img src="icon.png" alt="Mimerol" style="width:100px;height:70px;">
-        </h1>
-      </div>
-      <ul class="nav-links">
+  <header class="site-header">
+    <nav aria-label="Main">
+      <a class="logo" href="#home" aria-label="Mimerol - home">
+        <img src="icon.svg" alt="Mimerol" width="65" height="56">
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#about">About</a></li>
@@ -40,42 +43,42 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section id="home" class="hero">
       <div class="hero-content">
-        <h2>Professional Software Development Services</h2>
+        <h1>Professional Software Development Services</h1>
         <p>We build cutting-edge web applications, mobile apps, and custom software solutions that drive your business forward.</p>
         <a href="#contact" class="cta-button">Get Started</a>
       </div>
     </section>
 
-    <section id="services" class="services">
+    <section id="services" class="services" aria-labelledby="services-title">
       <div class="container">
-        <h2>Our Services</h2>
+        <h2 id="services-title">Our Services</h2>
         <div class="services-grid">
-          <div class="service-card">
+          <article class="service-card">
             <h3>Web Development</h3>
             <p>Modern, responsive websites and web applications built with the latest technologies.</p>
-          </div>
-          <div class="service-card">
+          </article>
+          <article class="service-card">
             <h3>Mobile Apps</h3>
             <p>Native and cross-platform mobile applications for iOS and Android.</p>
-          </div>
-          <div class="service-card">
+          </article>
+          <article class="service-card">
             <h3>Custom Software</h3>
             <p>Tailored software solutions to meet your specific business requirements.</p>
-          </div>
-          <div class="service-card">
+          </article>
+          <article class="service-card">
             <h3>Consulting</h3>
             <p>Technical consulting and architecture guidance for your development projects.</p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="about" class="about">
+    <section id="about" class="about" aria-labelledby="about-title">
       <div class="container">
-        <h2>About Mimerol</h2>
+        <h2 id="about-title">About Mimerol</h2>
         <p>We are a team of experienced software developers passionate about creating innovative solutions. With expertise in modern technologies and agile methodologies, we deliver high-quality software that exceeds expectations.</p>
         <div class="tech-stack">
           <h3>Technologies We Use</h3>
@@ -90,23 +93,27 @@
       </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="container">
-        <h2>Get In Touch</h2>
+        <h2 id="contact-title">Get In Touch</h2>
         <p>Ready to start your next project? Contact us today for a free consultation.</p>
         <div class="contact-info">
           <div class="contact-item">
             <h3>Email</h3>
-            <p>info@mimerol.com</p>
+            <p><a href="mailto:info@mimerol.com">info@mimerol.com</a></p>
           </div>
           <div class="contact-item">
             <h3>Phone</h3>
-            <p>+1 (786) 979-2243</p>
+            <p><a href="tel:+17869792243">+1 (786) 979-2243</a></p>
           </div>
           <div class="contact-item">
             <h3>Location</h3>
-            <p>14015 ISLAND BAY DR ORLANDO, FL 32828</p>
-            <p>1018 NW 2ND ST APT 6 MIAMI, FL 33128</p>
+            <address>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=14015+Island+Bay+Dr+Orlando+FL+32828" target="_blank" rel="noopener">14015 Island Bay Dr<br>Orlando, FL 32828</a>
+            </address>
+            <address>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=1018+NW+2nd+St+Apt+6+Miami+FL+33128" target="_blank" rel="noopener">1018 NW 2nd St, Apt 6<br>Miami, FL 33128</a>
+            </address>
           </div>
         </div>
       </div>
@@ -115,11 +122,11 @@
 
   <footer>
     <div class="container">
-      <p>&copy; 2025 Mimerol. All rights reserved.</p>
+      <p>&copy; <span id="year">2025</span> Mimerol. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="js/app.js" defer></script>
 
 </body>
 
